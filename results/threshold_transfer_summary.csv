@@ -1,0 +1,5 @@
+smell,val_opt_thresh,val_f1_tuned,test_f1_default_0.5,test_f1_transferred
+Data class,0.1083,0.1667,0.0,0.0483
+Feature envy,0.05,0.0,0.0,0.0018
+God class,0.2333,0.7414,0.5235,0.6032
+Long method,0.05,0.0,0.0,0.0014

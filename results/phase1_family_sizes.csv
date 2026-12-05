@@ -1,0 +1,18 @@
+Family_ID,Num_Projects,Total_Samples,Share_Pct,Projects
+F01,81,108109,99.16,"accumulo, activemq, airavata, archiva, atlas-sources, avro, beam, bookkeeper, calcite, camel, carbondata, cassandra, cayenne, cocoon, commons-beanutils, commons-cli, commons-codec, commons-collections4, commons-compress, commons-csv, commons-dbcp2, commons-email, commons-io, commons-lang3, commons-math3, commons-net, commons-validator, commons-vfs, continuum, crunch, cxf, directory-server, directory-studio, drill, flink, fop, giraph, hadoop, hbase, helix, hive, isis, jackrabbit, jackrabbit-oak, jena, johnzon, kafka, karaf, kerby, knox, kylin, lucene, manifoldcf, maven, nifi, nutch, ofbiz, olingo-odata, openjpa, openmeetings, opennlp, openwebbeans, parquet, pulsar, qpid-jms, ranger, reef, roller-weblogger, samza, shiro, storm, struts, syncope, tajo, tez, tika, tinkerpop, tomcat, uima-ruta, wicket, zeppelin"
+F02,1,305,0.28,curator
+F03,1,189,0.17,phoenix
+F04,1,121,0.11,plc4x
+F05,1,81,0.07,metron
+F06,1,73,0.07,jasml
+F07,1,38,0.03,clerezza
+F08,1,29,0.03,jfreechart
+F09,1,26,0.02,ant
+F10,1,21,0.02,xalan
+F11,1,10,0.01,ivy
+F12,1,8,0.01,jedit
+F13,1,4,0.0,logging-log4j1
+F14,1,4,0.0,poi
+F15,1,2,0.0,xerces2-j-trunk
+F16,1,1,0.0,jgrapht
+F17,1,1,0.0,velocity

@@ -1,0 +1,6 @@
+Rule,Families,Max_Comp_Projects,Max_Comp_Projects_RowPct,Max_Row_Comp_Projects,Max_Row_Comp_RowPct
+Prefix rule only,82,14,3.26,1,4.57
+Shared code (>=300 chars),70,22,43.63,22,43.63
+Shared code (>=100 chars),56,38,59.84,38,59.84
+Shared code (all lengths),24,74,98.34,74,98.34
+Combined (all code + prefix),17,81,99.16,81,99.16

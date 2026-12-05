@@ -1,0 +1,3 @@
+Dataset,Audit_Clean_Rows,Evaluated_Exact_Match_Rows,Dropped_Total,Dropped_NaN_Version,Dropped_NaN_File,Dropped_NaN_Class,Dropped_Type_Or_NaN_Key_Mismatch,Dropped_Absent_From_Parquet
+Dataset_A_Class,71503,71308,195,0,0,79,195,0
+Dataset_B_Method,37471,37370,101,0,0,20,101,0

@@ -1,0 +1,5 @@
+Dataset,Smell,Before_N,Before_Pos,Before_Rate_Pct,After_N,After_Pos,After_Rate_Pct,Dropped_Pos
+Dataset_A_Class,God class,71503,4434,6.2011,71308,4343,6.0905,91
+Dataset_A_Class,Data class,71503,3315,4.6362,71308,3315,4.6488,0
+Dataset_B_Method,Long method,37471,1548,4.1312,37370,1545,4.1343,3
+Dataset_B_Method,Feature envy,37471,2005,5.3508,37370,1992,5.3305,13

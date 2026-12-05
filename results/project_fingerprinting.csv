@@ -1,0 +1,3 @@
+features,project_id_accuracy,random_chance,n_projects
+MiniLM (384),0.5926,0.0105,95
+Metrics (15),0.0605,0.0105,95

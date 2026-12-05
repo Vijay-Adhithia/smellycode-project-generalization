@@ -1,0 +1,15 @@
+,,,precision,precision,recall,recall,f1,f1,pr_auc,pr_auc
+,,,mean,std,mean,std,mean,std,mean,std
+dataset,smell,protocol,,,,,,,,
+Dataset_A_Class,Data class,Project-Disjoint,0.7,0.483,0.0028,0.0027,0.0055,0.0053,0.3302,0.1061
+Dataset_A_Class,Data class,Random,0.9822,0.0171,0.0627,0.0081,0.1178,0.0146,0.5093,0.0243
+Dataset_A_Class,God class,Project-Disjoint,0.6354,0.115,0.4867,0.0949,0.5402,0.0616,0.6008,0.1001
+Dataset_A_Class,God class,Random,0.7675,0.0194,0.5078,0.0201,0.6111,0.0195,0.7162,0.0189
+Dataset_A_Class,Macro-Average,Project-Disjoint,0.6677,0.2534,0.2447,0.0467,0.2729,0.03,0.4655,0.0639
+Dataset_A_Class,Macro-Average,Random,0.8748,0.0167,0.2852,0.0109,0.3644,0.0122,0.6128,0.0183
+Dataset_B_Method,Feature envy,Project-Disjoint,0.5117,0.3914,0.0085,0.0102,0.0165,0.0193,0.2299,0.0694
+Dataset_B_Method,Feature envy,Random,0.5596,0.0666,0.0624,0.0075,0.112,0.0119,0.3235,0.0156
+Dataset_B_Method,Long method,Project-Disjoint,0.4839,0.2574,0.0447,0.0569,0.0761,0.0907,0.292,0.107
+Dataset_B_Method,Long method,Random,0.5951,0.0993,0.0947,0.0147,0.1629,0.0239,0.3326,0.0324
+Dataset_B_Method,Macro-Average,Project-Disjoint,0.4978,0.2661,0.0266,0.0327,0.0463,0.0533,0.261,0.0785
+Dataset_B_Method,Macro-Average,Random,0.5773,0.072,0.0786,0.01,0.1375,0.0162,0.3281,0.0214

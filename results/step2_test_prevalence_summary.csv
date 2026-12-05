@@ -1,0 +1,11 @@
+,,,test_n,test_n,test_n,test_n,pos_count,pos_count,pos_count,pos_count,pos_rate_pct,pos_rate_pct,pos_rate_pct,pos_rate_pct
+,,,mean,std,min,max,mean,std,min,max,mean,std,min,max
+dataset,protocol,smell,,,,,,,,,,,,
+Dataset_A_Class,Project-Disjoint,Data class,12489.1,2173.685,8870,16124,569.9,157.236,367,820,4.57,0.995,3.051,6.041
+Dataset_A_Class,Project-Disjoint,God class,12489.1,2173.685,8870,16124,699.3,153.684,468,909,5.68,1.316,4.123,8.267
+Dataset_A_Class,Random,Data class,14262.0,0.0,14262,14262,663.6,26.433,619,711,4.653,0.185,4.34,4.985
+Dataset_A_Class,Random,God class,14262.0,0.0,14262,14262,867.8,25.603,830,924,6.085,0.179,5.82,6.479
+Dataset_B_Method,Project-Disjoint,Feature envy,6701.8,1038.951,5179,8061,427.9,203.735,158,825,6.257,2.867,3.051,12.819
+Dataset_B_Method,Project-Disjoint,Long method,6701.8,1038.951,5179,8061,351.4,171.398,93,654,5.093,2.376,1.796,10.162
+Dataset_B_Method,Random,Feature envy,7474.0,0.0,7474,7474,397.7,17.16,370,421,5.321,0.23,4.95,5.633
+Dataset_B_Method,Random,Long method,7474.0,0.0,7474,7474,312.0,11.363,293,329,4.175,0.152,3.92,4.402
